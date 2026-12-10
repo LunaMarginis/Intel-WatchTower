@@ -4,21 +4,21 @@ Daily malware intelligence from abuse.ch: what is new, who is behind it, and whe
 
 ![collect](https://github.com/LunaMarginis/Intel-WatchTower/actions/workflows/collect.yml/badge.svg)
 
-**Last run:** 2026-12-09 11:38 UTC · **Health:** ⚠️ 21 checks passed, **1 warning(s)**: see Data health.
+**Last run:** 2026-12-10 03:17 UTC · **Health:** ⚠️ 28 checks passed, **1 warning(s)**: see Data health.
 
 ## At a glance
 
 |  | 🧬 ThreatFox · MD5 hashes | 🔗 URLhaus · malware URLs |
 |---|---|---|
-| In the latest export | 400 | 106,542 |
-| New since the previous run | 8 | 16,315 |
-| Added in the last 24 hours | 33 | 20,848 |
-| Added in the last 7 days | 400 | 80,660 |
-| Online right now | – | 84,538 (79%) |
-| Period the export covers | 162.2 h | 31.0 days |
-| Newest entry | 1.8 h ago | 0 min ago |
+| In the latest export | 293 | 116,871 |
+| New since the previous run | 0 | 12,870 |
+| Added in the last 24 hours | 8 | 10,671 |
+| Added in the last 7 days | 293 | 91,963 |
+| Online right now | – | 95,695 (82%) |
+| Period the export covers | 138.7 h | 30.1 days |
+| Newest entry | 17.4 h ago | 0 min ago |
 
-_URL data refreshed 2026-12-08 23:37 UTC._
+_URL data refreshed 2026-12-10 03:17 UTC._
 
 ## 🧬 Malware hashes
 
@@ -28,19 +28,19 @@ Unique MD5 hashes first reported in the last 7 days, against the 7 days before.
 
 | # | Family | Hashes (7 d) | vs previous 7 d | Per day | First seen (UTC) | Confidence | Also known as |
 |---|---|---|---|---|---|---|---|
-| 1 | **Coinminer** | 76 | ▲ +55 | `▁▁▂█▁▁▁` | 12-02 15:41 | 95% | – |
-| 2 | **stealler** | 51 | ▲ +22 | `▄▁█▄▁▂▁` | 12-02 15:41 | 95% | – |
-| 3 | **Unknown malware** | 42 | 🆕 new | `█▁▁▁▁▁▁` | 12-03 15:12 | 100% | – |
-| 4 | **VShell** | 31 | ▲ +26 | `▁▁▃█▁▁▁` | 12-02 15:40 | 95% | – |
-| 5 | **ZStealer** | 18 | ▼ -143 | `▁▁▁▁▁█▁` | 12-02 15:41 | 95% | ZStealer |
-| 6 | **Raven Stealer** | 17 | ▼ -16 | `▃▁█▂▁▁▁` | 12-02 15:40 | 95% | – |
-| 7 | **Venus Stealer** | 13 | ▲ +10 | `▁▁█▃▁▁▁` | 12-02 15:40 | 95% | – |
-| 8 | **NetWire RC** | 9 | ▲ +4 | `█▁█▁▁▁▁` | 12-02 15:40 | 95% | NetWeird, NetWire, Recam |
-| 9 | **Agent Tesla** | 8 | ▼ -12 | `▅▁▁▁▁█▁` | 12-02 15:40 | 95% | AgenTesla, AgentTesla, Negasteal |
-| 10 | **CrossRAT** | 8 | ▲ +5 | `█▁▁▁▁▅▁` | 12-02 15:40 | 95% | Trupto |
-**New hashes per day, last 14 days:** `▇▄▆▇▄▄█▇▁▆▇▁▃▂` (today 8, busiest day 107).
+| 1 | **Coinminer** | 74 | ▲ +51 | `▁▂█▁▁▁▁` | 12-03 15:34 | 95% | – |
+| 2 | **Unknown malware** | 42 | 🆕 new | `▁▁▁▁▁▁▁` | 12-03 15:12 | 100% | – |
+| 3 | **VShell** | 23 | ▲ +10 | `▁▃█▁▁▁▁` | 12-03 15:34 | 95% | – |
+| 4 | **stealler** | 18 | ▼ -44 | `▁█▄▁▂▁▁` | 12-03 15:33 | 95% | – |
+| 5 | **ZStealer** | 17 | ▼ -77 | `▁▁▁▁█▁▁` | 12-05 16:32 | 95% | ZStealer |
+| 6 | **Venus Stealer** | 10 | ▲ +4 | `▁█▃▁▁▁▁` | 12-05 16:32 | 95% | – |
+| 7 | **Raven Stealer** | 9 | ▼ -25 | `▁█▂▁▁▁▁` | 12-03 15:34 | 95% | – |
+| 8 | **INC** | 8 | 🆕 new | `▁█▁▁▁▁▁` | 12-05 07:43 | 100% | – |
+| 9 | **ValleyRAT** | 8 | ▼ -4 | `▁█▁▁▁▁▁` | 12-03 15:34 | 95% | Winos |
+| 10 | **Vidar** | 7 | ▼ -7 | `▁█▁▁▁▁▁` | 12-03 15:33 | 95% | – |
+**New hashes per day, last 14 days:** `▄▆▇▄▄█▇▁▆▇▁▃▂▁` (today 0, busiest day 107).
 
-**Threat types:** payload 400  
+**Threat types:** payload 293  
 **Reporter confidence in the latest export:** 50–100% (average 96%)  
 **Tags (7 d):** STRU 37, ransomware 13, inc 8, incransom 8, Android 8, PrivaraUnmask 8, APT-C-50 6, FurBall 6  
 
@@ -48,30 +48,30 @@ _Archive: 3,692 hashes collected so far (kept up to 400 days)._
 
 ## 🔗 Malware URLs
 
-**Added per day, last 14 days:** `▁▁▁▂▁▂▁▁▁▂▂██▆` (last 24 h: 20,848, last 7 d: 80,660).
+**Added per day, last 14 days:** `▁▂▁▂▁▁▁▂▂██▆▄▁` (last 24 h: 10,671, last 7 d: 91,963).
 
 #### Top tags (each tag counted on its own)
 
 | Tag | URLs | Online |
 |---|---|---|
-| `github` | 80,826 | 80,069 |
-| `js` | 75,140 | 74,857 |
-| `DEVPOPPER` | 70,993 | 70,769 |
-| `TxDataHiding` | 54,497 | 54,359 |
-| `VSCode` | 22,296 | 22,210 |
-| `Mozi` | 10,657 | – |
-| `mirai` | 6,714 | – |
-| `elf` | 5,215 | 1,289 |
+| `github` | 92,355 | 91,477 |
+| `js` | 87,346 | 86,843 |
+| `DEVPOPPER` | 83,142 | 82,707 |
+| `TxDataHiding` | 64,003 | 63,699 |
+| `VSCode` | 25,139 | 24,985 |
+| `Mozi` | 10,353 | – |
+| `mirai` | 6,519 | – |
+| `elf` | 5,025 | 1,260 |
 
-_3,327 URLs (3%) carry no tag and are not counted above._
+_2,491 URLs (2%) carry no tag and are not counted above._
 
-**Fastest growing this week:** `DEVPOPPER` 69,380 (▲ +69328), `js` 70,427 (▲ +68137), `github` 71,222 (▲ +66972), `TxDataHiding` 52,656 (▲ +52608), `VSCode` 17,831 (▲ +15557), `vshell` 1,965 (▲ +1963)
+**Fastest growing this week:** `DEVPOPPER` 81,491 (▲ +81425), `js` 82,320 (▲ +79758), `github` 83,013 (▲ +78597), `TxDataHiding` 62,162 (▲ +62138), `VSCode` 20,366 (▲ +17820), `vshell` 1,932 (▲ +1897)
 
-**Most common tag combinations:** `DEVPOPPER + github + js + TxDataHiding` 52,558, `DEVPOPPER + github + js + VSCode` 16,335, `Mozi` 4,397, `github + js + VSCode` 3,583, `mirai + Mozi` 2,874
+**Most common tag combinations:** `DEVPOPPER + github + js + TxDataHiding` 61,920, `DEVPOPPER + github + js + VSCode` 18,978, `Mozi` 4,413, `github + js + VSCode` 3,583, `mirai + Mozi` 2,712
 
-**Where it is hosted:** 20% of URLs sit on a bare IP address; 7,204 different hosts, 959 serving malware right now.  
-**Abused platforms:** 77% of URLs sit on shared platforms: GitHub 81,234, Discord 165, Dropbox 136, Google Drive 117, GitLab 87, Cloudflare Pages 38  
-**File types:** (none) 50,373, ttf 14,534, js 10,308, woff2 6,400, mjs 6,134, sh 4,971, zip 3,910, exe 1,904  
+**Where it is hosted:** 17% of URLs sit on a bare IP address; 7,059 different hosts, 952 serving malware right now.  
+**Abused platforms:** 80% of URLs sit on shared platforms: GitHub 92,779, Discord 146, Dropbox 142, Google Drive 101, GitLab 89, Cloudflare Pages 41  
+**File types:** (none) 56,819, ttf 16,502, js 11,784, woff2 7,237, mjs 6,572, sh 4,813, zip 3,462, exe 1,815  
 
 _Platforms such as GitHub, Discord or Dropbox are counted apart: attackers abuse them, so a URL there says nothing about where the attacker is, and they must not be blocked because of this list._
 
@@ -81,49 +81,56 @@ Domains and IP addresses reported to ThreatFox, with the malware family behind t
 
 |  | 🌐 Domains | 🖥️ IP addresses |
 |---|---|---|
-| In the latest export | 2,712 | 6,828 |
-| New since the previous run | 109 | 846 |
-| First reported, last 24 h | 184 | 1,100 |
-| First reported, last 7 days | 2,709 | 6,355 |
-| …of them command-and-control | 983 | 6,282 |
-| …delivery and other | 1,726 | 73 |
+| In the latest export | 2,752 | 6,853 |
+| New since the previous run | 126 | 466 |
+| First reported, last 24 h | 208 | 1,249 |
+| First reported, last 7 days | 2,749 | 6,384 |
+| …of them command-and-control | 1,015 | 6,312 |
+| …delivery and other | 1,734 | 72 |
 
 
-**Domains, top families (7 days):** StrelaStealer 492, Unknown Loader 458, Vidar 325, ClearFake 248, GammaLoad 218  
-**Domains, top command-and-control families:** Vidar 325, GammaLoad 218, SalatStealer 154, Unknown malware 64, Unknown RAT 21  
+**Domains, top families (7 days):** StrelaStealer 492, Unknown Loader 457, Vidar 320, ClearFake 255, GammaLoad 218  
+**Domains, top command-and-control families:** Vidar 320, GammaLoad 218, SalatStealer 154, Unknown malware 64, Astaroth 30  
 
-**IP addresses, top families (7 days):** Unknown malware 5,651, Sliver 71, Mirai 66, Remcos 60, Drifter 52  
-**IP addresses, top command-and-control families:** Unknown malware 5,637, Sliver 71, Remcos 60, Drifter 52, PureRAT 47  
-**Most reported ports:** 443 (1,364), 8787 (1,316), 9119 (1,237), 80 (397), 8080 (269), 8443 (110), 19119 (72), 9120 (57)  
+**IP addresses, top families (7 days):** Unknown malware 5,703, Mirai 72, Sliver 57, Remcos 57, Drifter 52  
+**IP addresses, top command-and-control families:** Unknown malware 5,691, Sliver 57, Remcos 57, Drifter 52, VShell 36  
+**Most reported ports:** 443 (1,557), 8787 (1,306), 9119 (1,176), 80 (457), 8080 (253), 8443 (99), 19119 (70), 9120 (56)  
 
-**Also serving malware in URLhaus:** 192 entries (the list itself is not published).
+**Also serving malware in URLhaus:** 186 entries (the list itself is not published).
 
 ## Data health
 
 |  | Check | Result |
 |---|---|---|
-| ✅ | `threatfox: download` | 6232 KB in 9.7 s |
+| ✅ | `threatfox: download` | 6259 KB in 26.3 s |
 | ✅ | `threatfox: columns` | all 10 needed columns present (5 others ignored) |
-| ✅ | `threatfox: lines read` | all 400 data lines parsed |
+| ✅ | `threatfox: lines read` | all 293 data lines parsed |
 | ✅ | `threatfox: values valid` | every row passed validation |
-| ✅ | `threatfox: volume` | 400 rows (last time 392) |
-| ✅ | `threatfox: freshness` | newest hash is 1.8 h old |
-| ✅ | `threatfox: freshness` | export file is 1.0 h old |
-| ⚠️ | `threatfox: new items` | 8 new far below the recent average of 49 |
-| ✅ | `urlhaus: refresh` | not due: refreshed 2026-12-08 23:37 UTC (once a day) |
+| ✅ | `threatfox: volume` | 293 rows (last time 400) |
+| ✅ | `threatfox: freshness` | newest hash is 17.4 h old |
+| ✅ | `threatfox: freshness` | export file is 0.7 h old |
+| ⚠️ | `threatfox: new items` | 0 new far below the recent average of 42 |
+| ✅ | `urlhaus: download` | 29058 KB in 239.2 s |
+| ✅ | `urlhaus: columns` | all 7 needed columns present (2 others ignored) |
+| ✅ | `urlhaus: lines read` | all 116871 data lines parsed |
+| ✅ | `urlhaus: values valid` | every row passed validation |
+| ✅ | `urlhaus: volume` | 116871 rows (last time 106542) |
+| ✅ | `urlhaus: freshness` | export file is 0.2 h old |
+| ✅ | `urlhaus: freshness` | newest URL is 0.2 h old |
+| ✅ | `urlhaus: indicators` | 12870 new URLs and 804 status changes recorded |
 | ✅ | `threatfox domains: columns` | all 10 needed columns present (5 others ignored) |
-| ✅ | `threatfox domains: lines read` | all 2716 data lines parsed |
+| ✅ | `threatfox domains: lines read` | all 2756 data lines parsed |
 | ✅ | `threatfox domains: values valid` | every row passed validation |
-| ✅ | `threatfox domains: volume` | 2712 rows (last time 2719) |
-| ✅ | `threatfox domains: freshness` | newest entry is 1.6 h old |
-| ✅ | `threatfox domains: freshness` | export file is 1.0 h old |
+| ✅ | `threatfox domains: volume` | 2752 rows (last time 2712) |
+| ✅ | `threatfox domains: freshness` | newest entry is 1.2 h old |
+| ✅ | `threatfox domains: freshness` | export file is 0.7 h old |
 | ✅ | `threatfox ips: columns` | all 10 needed columns present (5 others ignored) |
-| ✅ | `threatfox ips: lines read` | all 7942 data lines parsed |
+| ✅ | `threatfox ips: lines read` | all 7928 data lines parsed |
 | ✅ | `threatfox ips: values valid` | every row passed validation |
-| ✅ | `threatfox ips: volume` | 6828 rows (last time 6295) |
-| ✅ | `threatfox ips: freshness` | newest entry is 1.8 h old |
-| ✅ | `threatfox ips: freshness` | export file is 1.0 h old |
-| ✅ | `output safety` | 12 published files contain no live URL |
+| ✅ | `threatfox ips: volume` | 6853 rows (last time 6828) |
+| ✅ | `threatfox ips: freshness` | newest entry is 2.8 h old |
+| ✅ | `threatfox ips: freshness` | export file is 0.7 h old |
+| ✅ | `output safety` | 14 published files contain no live URL |
 
 ## How this works
 
