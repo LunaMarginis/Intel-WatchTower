@@ -1,8 +1,8 @@
 {
- "at": "2026-12-19T17:10:58+00:00",
+ "at": "2026-12-20T05:15:22+00:00",
  "checks": [
   {
-   "detail": "6764 KB in 11.2 s",
+   "detail": "6772 KB in 13.9 s",
    "name": "threatfox: download",
    "status": "pass"
   },
@@ -27,58 +27,23 @@
    "status": "pass"
   },
   {
-   "detail": "newest hash is 23.9 h old",
+   "detail": "newest hash is 36.0 h old",
+   "name": "threatfox: freshness",
+   "status": "warn"
+  },
+  {
+   "detail": "export file is 0.6 h old",
    "name": "threatfox: freshness",
    "status": "pass"
   },
   {
-   "detail": "export file is 0.5 h old",
-   "name": "threatfox: freshness",
-   "status": "pass"
-  },
-  {
-   "detail": "0 new, far below the recent average of 33",
+   "detail": "0 new, far below the recent average of 21",
    "name": "threatfox: new items",
    "status": "warn"
   },
   {
-   "detail": "41993 KB in 101.3 s",
-   "name": "urlhaus: download",
-   "status": "pass"
-  },
-  {
-   "detail": "all 7 needed columns present (2 others ignored)",
-   "name": "urlhaus: columns",
-   "status": "pass"
-  },
-  {
-   "detail": "all 166,848 data lines parsed",
-   "name": "urlhaus: lines read",
-   "status": "pass"
-  },
-  {
-   "detail": "every row passed validation",
-   "name": "urlhaus: values valid",
-   "status": "pass"
-  },
-  {
-   "detail": "166,848 rows (last time 160,596)",
-   "name": "urlhaus: volume",
-   "status": "pass"
-  },
-  {
-   "detail": "export file is 0.5 h old",
-   "name": "urlhaus: freshness",
-   "status": "pass"
-  },
-  {
-   "detail": "newest URL is 0.5 h old",
-   "name": "urlhaus: freshness",
-   "status": "pass"
-  },
-  {
-   "detail": "7664 new URLs and 765 status changes recorded",
-   "name": "urlhaus: indicators",
+   "detail": "not due: refreshed 2026-12-19 17:10 UTC (once a day)",
+   "name": "urlhaus: refresh",
    "status": "pass"
   },
   {
@@ -87,7 +52,7 @@
    "status": "pass"
   },
   {
-   "detail": "all 2,251 data lines parsed",
+   "detail": "all 2,274 data lines parsed",
    "name": "threatfox domains: lines read",
    "status": "pass"
   },
@@ -97,17 +62,17 @@
    "status": "pass"
   },
   {
-   "detail": "2,251 rows (last time 2,133)",
+   "detail": "2,274 rows (last time 2,251)",
    "name": "threatfox domains: volume",
    "status": "pass"
   },
   {
-   "detail": "newest entry is 0.5 h old",
+   "detail": "newest entry is 0.6 h old",
    "name": "threatfox domains: freshness",
    "status": "pass"
   },
   {
-   "detail": "export file is 0.5 h old",
+   "detail": "export file is 0.6 h old",
    "name": "threatfox domains: freshness",
    "status": "pass"
   },
@@ -117,7 +82,7 @@
    "status": "pass"
   },
   {
-   "detail": "all 7,339 data lines parsed",
+   "detail": "all 7,438 data lines parsed",
    "name": "threatfox ips: lines read",
    "status": "pass"
   },
@@ -127,22 +92,22 @@
    "status": "pass"
   },
   {
-   "detail": "5,992 rows (last time 5,656)",
+   "detail": "6,120 rows (last time 5,992)",
    "name": "threatfox ips: volume",
    "status": "pass"
   },
   {
-   "detail": "newest entry is 0.5 h old",
+   "detail": "newest entry is 0.9 h old",
    "name": "threatfox ips: freshness",
    "status": "pass"
   },
   {
-   "detail": "export file is 0.5 h old",
+   "detail": "export file is 0.6 h old",
    "name": "threatfox ips: freshness",
    "status": "pass"
   },
   {
-   "detail": "14 published files contain no live URL",
+   "detail": "11 published files contain no live URL",
    "name": "output safety",
    "status": "pass"
   }
@@ -155,10 +120,6 @@
    "min": 75
   },
   "daily": [
-   [
-    "2026-12-06",
-    95
-   ],
    [
     "2026-12-07",
     0
@@ -210,6 +171,10 @@
    [
     "2026-12-19",
     0
+   ],
+   [
+    "2026-12-20",
+    0
    ]
   ],
   "families": [
@@ -220,8 +185,8 @@
     "confidence": 95,
     "count": 76,
     "daily": [
-     0,
      76,
+     0,
      0,
      0,
      0,
@@ -246,8 +211,8 @@
      0,
      0,
      0,
-     0,
      51,
+     0,
      0,
      0
     ],
@@ -263,11 +228,11 @@
     "count": 17,
     "daily": [
      0,
-     0,
      7,
      0,
      9,
      1,
+     0,
      0
     ],
     "family": "AsyncRAT",
@@ -281,11 +246,11 @@
     "confidence": 95,
     "count": 14,
     "daily": [
-     0,
      1,
      0,
      0,
      13,
+     0,
      0,
      0
     ],
@@ -303,8 +268,8 @@
     "count": 10,
     "daily": [
      0,
-     0,
      10,
+     0,
      0,
      0,
      0,
@@ -321,11 +286,11 @@
     "confidence": 95,
     "count": 5,
     "daily": [
-     0,
      2,
      2,
      0,
      1,
+     0,
      0,
      0
     ],
@@ -343,10 +308,10 @@
     "count": 5,
     "daily": [
      0,
-     0,
      2,
      0,
      3,
+     0,
      0,
      0
     ],
@@ -362,8 +327,8 @@
     "count": 5,
     "daily": [
      0,
-     0,
      5,
+     0,
      0,
      0,
      0,
@@ -380,9 +345,9 @@
     "confidence": 95,
     "count": 5,
     "daily": [
-     0,
      2,
      3,
+     0,
      0,
      0,
      0,
@@ -400,8 +365,8 @@
     "count": 4,
     "daily": [
      0,
-     0,
      4,
+     0,
      0,
      0,
      0,
@@ -419,8 +384,8 @@
     "count": 4,
     "daily": [
      0,
-     0,
      4,
+     0,
      0,
      0,
      0,
@@ -437,8 +402,8 @@
     "confidence": 95,
     "count": 3,
     "daily": [
-     0,
      3,
+     0,
      0,
      0,
      0,
@@ -461,8 +426,8 @@
     "count": 3,
     "daily": [
      0,
-     0,
      3,
+     0,
      0,
      0,
      0,
@@ -484,8 +449,8 @@
     "count": 3,
     "daily": [
      0,
-     0,
      3,
+     0,
      0,
      0,
      0,
@@ -502,9 +467,9 @@
     "confidence": 95,
     "count": 3,
     "daily": [
-     0,
      2,
      1,
+     0,
      0,
      0,
      0,
@@ -524,11 +489,11 @@
     "count": 3,
     "daily": [
      0,
-     0,
      2,
      0,
      0,
      1,
+     0,
      0
     ],
     "family": "RedLine Stealer",
@@ -542,11 +507,11 @@
     "confidence": 95,
     "count": 3,
     "daily": [
-     0,
      2,
      0,
      0,
      1,
+     0,
      0,
      0
     ],
@@ -562,8 +527,8 @@
     "count": 3,
     "daily": [
      0,
-     0,
      3,
+     0,
      0,
      0,
      0,
@@ -583,8 +548,8 @@
     "count": 2,
     "daily": [
      0,
-     0,
      2,
+     0,
      0,
      0,
      0,
@@ -603,9 +568,9 @@
     "confidence": 95,
     "count": 2,
     "daily": [
+     1,
+     1,
      0,
-     1,
-     1,
      0,
      0,
      0,
@@ -625,8 +590,8 @@
      0,
      0,
      0,
-     0,
      2,
+     0,
      0,
      0
     ],
@@ -642,10 +607,10 @@
     "count": 2,
     "daily": [
      0,
-     0,
      1,
      0,
      1,
+     0,
      0,
      0
     ],
@@ -663,8 +628,8 @@
      0,
      0,
      0,
-     0,
      2,
+     0,
      0,
      0
     ],
@@ -684,8 +649,8 @@
     "count": 2,
     "daily": [
      0,
-     0,
      2,
+     0,
      0,
      0,
      0,
@@ -703,8 +668,8 @@
     "count": 2,
     "daily": [
      0,
-     0,
      2,
+     0,
      0,
      0,
      0,
@@ -724,8 +689,8 @@
      0,
      0,
      0,
-     0,
      2,
+     0,
      0,
      0
     ],
@@ -747,8 +712,8 @@
     "count": 1,
     "daily": [
      0,
-     0,
      1,
+     0,
      0,
      0,
      0,
@@ -769,8 +734,8 @@
     "count": 1,
     "daily": [
      0,
-     0,
      1,
+     0,
      0,
      0,
      0,
@@ -792,8 +757,8 @@
     "confidence": 95,
     "count": 1,
     "daily": [
-     0,
      1,
+     0,
      0,
      0,
      0,
@@ -812,8 +777,8 @@
     "count": 1,
     "daily": [
      0,
-     0,
      1,
+     0,
      0,
      0,
      0,
@@ -830,8 +795,8 @@
     "confidence": 95,
     "count": 1,
     "daily": [
-     0,
      1,
+     0,
      0,
      0,
      0,
@@ -850,8 +815,8 @@
     "count": 1,
     "daily": [
      0,
-     0,
      1,
+     0,
      0,
      0,
      0,
@@ -869,8 +834,8 @@
     "count": 1,
     "daily": [
      0,
-     0,
      1,
+     0,
      0,
      0,
      0,
@@ -887,8 +852,8 @@
     "confidence": 95,
     "count": 1,
     "daily": [
-     0,
      1,
+     0,
      0,
      0,
      0,
@@ -909,8 +874,8 @@
      0,
      0,
      0,
-     0,
      1,
+     0,
      0,
      0
     ],
@@ -926,8 +891,8 @@
     "count": 1,
     "daily": [
      0,
-     0,
      1,
+     0,
      0,
      0,
      0,
@@ -945,8 +910,8 @@
     "count": 1,
     "daily": [
      0,
-     0,
      1,
+     0,
      0,
      0,
      0,
@@ -967,8 +932,8 @@
      0,
      0,
      0,
-     0,
      1,
+     0,
      0
     ],
     "family": "MetaStealer",
@@ -985,8 +950,8 @@
      0,
      0,
      0,
-     0,
      1,
+     0,
      0,
      0
     ],
@@ -1004,8 +969,8 @@
     "count": 1,
     "daily": [
      0,
-     0,
      1,
+     0,
      0,
      0,
      0,
@@ -1024,8 +989,8 @@
     "confidence": 95,
     "count": 1,
     "daily": [
-     0,
      1,
+     0,
      0,
      0,
      0,
@@ -1047,8 +1012,8 @@
     "count": 1,
     "daily": [
      0,
-     0,
      1,
+     0,
      0,
      0,
      0,
@@ -1066,8 +1031,8 @@
     "count": 1,
     "daily": [
      0,
-     0,
      1,
+     0,
      0,
      0,
      0,
@@ -1085,8 +1050,8 @@
     "count": 1,
     "daily": [
      0,
-     0,
      1,
+     0,
      0,
      0,
      0,
@@ -1106,8 +1071,8 @@
     "count": 1,
     "daily": [
      0,
-     0,
      1,
+     0,
      0,
      0,
      0,
@@ -1122,11 +1087,11 @@
   ],
   "families_in_export": 45,
   "in_export": 252,
-  "last24h": 1,
+  "last24h": 0,
   "last7": 252,
   "new_this_run": 0,
-  "newest_age_hours": 23.9,
-  "spark": "\u2588\u2581\u2583\u2582\u2585\u2587\u2581\u2581\u2588\u2586\u2581\u2587\u2581\u2581",
+  "newest_age_hours": 36.0,
+  "spark": "\u2581\u2583\u2582\u2586\u2587\u2581\u2581\u2588\u2586\u2581\u2588\u2581\u2581\u2581",
   "threat_types": [
    [
     "payload",
@@ -1137,12 +1102,8 @@
  },
  "infra": {
   "domains": {
-   "c2_7d": 1382,
+   "c2_7d": 1380,
    "daily": [
-    [
-     "2026-12-06",
-     857
-    ],
     [
      "2026-12-07",
      675
@@ -1193,7 +1154,11 @@
     ],
     [
      "2026-12-19",
-     219
+     271
+    ],
+    [
+     "2026-12-20",
+     20
     ]
    ],
    "families": [
@@ -1207,19 +1172,19 @@
     ],
     [
      "Unknown malware",
-     420
+     444
     ],
     [
      "ClearFake",
-     365
+     377
     ],
     [
      "Vidar",
-     316
+     317
     ],
     [
      "StrelaStealer",
-     141
+     121
     ],
     [
      "XMRIG",
@@ -1237,23 +1202,23 @@
     ],
     [
      "Vidar",
-     313
+     314
     ],
     [
      "Unknown malware",
-     279
+     281
     ],
     [
      "XMRIG",
      51
     ],
     [
-     "WARDENStealer",
+     "Agent Tesla",
      31
     ],
     [
-     "Agent Tesla",
-     31
+     "WARDENStealer",
+     26
     ],
     [
      "Remus",
@@ -1264,22 +1229,22 @@
      19
     ]
    ],
-   "in_export": 2251,
-   "last24h": 280,
-   "last7": 2742,
-   "new_this_run": 209,
-   "newest_age_hours": 0.5,
-   "other_7d": 1360,
+   "in_export": 2274,
+   "last24h": 187,
+   "last7": 2765,
+   "new_this_run": 72,
+   "newest_age_hours": 0.6,
+   "other_7d": 1385,
    "ports": [],
-   "spark": "\u2586\u2585\u2582\u2582\u2582\u2582\u2582\u2582\u2582\u2584\u2583\u2588\u2583\u2582",
+   "spark": "\u2585\u2582\u2582\u2582\u2582\u2582\u2582\u2582\u2584\u2583\u2588\u2583\u2583\u2581",
    "types": [
     [
      "botnet_cc",
-     1382
+     1380
     ],
     [
      "payload_delivery",
-     1333
+     1358
     ],
     [
      "cc_skimming",
@@ -1288,12 +1253,8 @@
    ]
   },
   "ips": {
-   "c2_7d": 5467,
+   "c2_7d": 5581,
    "daily": [
-    [
-     "2026-12-06",
-     835
-    ],
     [
      "2026-12-07",
      867
@@ -1344,17 +1305,21 @@
     ],
     [
      "2026-12-19",
-     427
+     544
+    ],
+    [
+     "2026-12-20",
+     176
     ]
    ],
    "families": [
     [
      "Unknown malware",
-     4627
+     4751
     ],
     [
      "Mirai",
-     122
+     119
     ],
     [
      "VShell",
@@ -1362,29 +1327,29 @@
     ],
     [
      "Sliver",
-     92
+     89
     ],
     [
      "Quasar RAT",
      50
     ],
     [
-     "Cobalt Strike",
-     49
-    ],
-    [
      "AdaptixC2",
-     44
+     47
     ],
     [
-     "Vidar",
-     37
+     "Cobalt Strike",
+     47
+    ],
+    [
+     "Remcos",
+     38
     ]
    ],
    "families_c2": [
     [
      "Unknown malware",
-     4613
+     4737
     ],
     [
      "VShell",
@@ -1392,74 +1357,74 @@
     ],
     [
      "Sliver",
-     92
+     89
     ],
     [
      "Mirai",
-     63
+     60
     ],
     [
      "Quasar RAT",
      50
     ],
     [
-     "Cobalt Strike",
-     49
+     "AdaptixC2",
+     47
     ],
     [
-     "AdaptixC2",
-     44
+     "Cobalt Strike",
+     47
     ],
     [
      "Remcos",
-     36
+     38
     ]
    ],
-   "in_export": 5992,
-   "last24h": 787,
-   "last7": 5556,
-   "new_this_run": 499,
-   "newest_age_hours": 0.5,
+   "in_export": 6120,
+   "last24h": 538,
+   "last7": 5670,
+   "new_this_run": 293,
+   "newest_age_hours": 0.9,
    "other_7d": 89,
    "ports": [
     [
      443,
-     1879
+     2046
     ],
     [
      8787,
-     1178
+     1143
     ],
     [
      80,
-     573
+     567
     ],
     [
      8080,
-     249
+     254
     ],
     [
      8443,
-     234
+     241
     ],
     [
      9119,
-     149
+     143
     ],
     [
      9999,
-     134
+     137
     ],
     [
      2096,
-     121
+     114
     ]
    ],
-   "spark": "\u2585\u2585\u2588\u2586\u2585\u2586\u2583\u2584\u2584\u2584\u2584\u2586\u2585\u2583",
+   "spark": "\u2585\u2588\u2586\u2585\u2586\u2583\u2584\u2584\u2584\u2584\u2586\u2585\u2583\u2582",
    "types": [
     [
      "botnet_cc",
-     5467
+     5581
     ],
     [
      "payload_delivery",
@@ -1467,7 +1432,7 @@
     ]
    ]
   },
-  "overlap_total": 232
+  "overlap_total": 227
  },
  "status": "warn",
  "urls": {
