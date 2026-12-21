@@ -1,8 +1,8 @@
 {
- "at": "2026-12-21T05:52:13+00:00",
+ "at": "2026-12-21T21:09:02+00:00",
  "checks": [
   {
-   "detail": "6805 KB in 14.4 s",
+   "detail": "6844 KB in 97.8 s",
    "name": "threatfox: download",
    "status": "pass"
   },
@@ -12,7 +12,7 @@
    "status": "pass"
   },
   {
-   "detail": "all 317 data lines parsed",
+   "detail": "all 225 data lines parsed",
    "name": "threatfox: lines read",
    "status": "pass"
   },
@@ -22,28 +22,63 @@
    "status": "pass"
   },
   {
-   "detail": "317 rows (last time 252)",
+   "detail": "225 rows (last time 317)",
    "name": "threatfox: volume",
    "status": "pass"
   },
   {
-   "detail": "newest hash is 11.3 h old",
+   "detail": "newest hash is 11.5 h old",
    "name": "threatfox: freshness",
    "status": "pass"
   },
   {
-   "detail": "export file is 0.3 h old",
+   "detail": "export file is 0.5 h old",
    "name": "threatfox: freshness",
    "status": "pass"
   },
   {
-   "detail": "65 new (recent average 21)",
+   "detail": "1 new, far below the recent average of 26",
    "name": "threatfox: new items",
+   "status": "warn"
+  },
+  {
+   "detail": "46107 KB in 5.0 s, after 2 attempts",
+   "name": "urlhaus: download",
    "status": "pass"
   },
   {
-   "detail": "not due: refreshed 2026-12-20 17:24 UTC (once a day)",
-   "name": "urlhaus: refresh",
+   "detail": "all 7 needed columns present (2 others ignored)",
+   "name": "urlhaus: columns",
+   "status": "pass"
+  },
+  {
+   "detail": "all 183,417 data lines parsed",
+   "name": "urlhaus: lines read",
+   "status": "pass"
+  },
+  {
+   "detail": "every row passed validation",
+   "name": "urlhaus: values valid",
+   "status": "pass"
+  },
+  {
+   "detail": "183,417 rows (last time 176,788)",
+   "name": "urlhaus: volume",
+   "status": "pass"
+  },
+  {
+   "detail": "export file is 0.1 h old",
+   "name": "urlhaus: freshness",
+   "status": "pass"
+  },
+  {
+   "detail": "newest URL is 0.1 h old",
+   "name": "urlhaus: freshness",
+   "status": "pass"
+  },
+  {
+   "detail": "7715 new URLs and 1324 status changes recorded",
+   "name": "urlhaus: indicators",
    "status": "pass"
   },
   {
@@ -52,7 +87,7 @@
    "status": "pass"
   },
   {
-   "detail": "all 2,397 data lines parsed",
+   "detail": "all 2,367 data lines parsed",
    "name": "threatfox domains: lines read",
    "status": "pass"
   },
@@ -62,17 +97,17 @@
    "status": "pass"
   },
   {
-   "detail": "2,397 rows (last time 2,381)",
+   "detail": "2,367 rows (last time 2,397)",
    "name": "threatfox domains: volume",
    "status": "pass"
   },
   {
-   "detail": "newest entry is 1.9 h old",
+   "detail": "newest entry is 1.1 h old",
    "name": "threatfox domains: freshness",
    "status": "pass"
   },
   {
-   "detail": "export file is 0.3 h old",
+   "detail": "export file is 0.5 h old",
    "name": "threatfox domains: freshness",
    "status": "pass"
   },
@@ -82,7 +117,7 @@
    "status": "pass"
   },
   {
-   "detail": "all 6,793 data lines parsed",
+   "detail": "all 6,780 data lines parsed",
    "name": "threatfox ips: lines read",
    "status": "pass"
   },
@@ -92,32 +127,32 @@
    "status": "pass"
   },
   {
-   "detail": "5,545 rows (last time 5,935)",
+   "detail": "5,558 rows (last time 5,545)",
    "name": "threatfox ips: volume",
    "status": "pass"
   },
   {
-   "detail": "newest entry is 0.3 h old",
+   "detail": "newest entry is 0.7 h old",
    "name": "threatfox ips: freshness",
    "status": "pass"
   },
   {
-   "detail": "export file is 0.3 h old",
+   "detail": "export file is 0.5 h old",
    "name": "threatfox ips: freshness",
    "status": "pass"
   },
   {
-   "detail": "12 published files contain no live URL",
+   "detail": "15 published files contain no live URL",
    "name": "output safety",
    "status": "pass"
   }
  ],
  "hashes": {
-  "archive_total": 4152,
+  "archive_total": 4153,
   "confidence": {
-   "avg": 95,
+   "avg": 94,
    "max": 100,
-   "min": 75
+   "min": 50
   },
   "daily": [
    [
@@ -174,31 +209,10 @@
    ],
    [
     "2026-12-21",
-    0
+    1
    ]
   ],
   "families": [
-   {
-    "aliases": [
-     "Z*Stealer"
-    ],
-    "confidence": 95,
-    "count": 76,
-    "daily": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "family": "ZStealer",
-    "first_seen": "2026-12-14 16:30:37+00:00",
-    "key": "win.zstealer",
-    "last_seen": "2026-12-14 16:31:49+00:00",
-    "previous": 73
-   },
    {
     "aliases": [
      "Breut",
@@ -244,7 +258,7 @@
    {
     "aliases": [],
     "confidence": 95,
-    "count": 14,
+    "count": 13,
     "daily": [
      0,
      0,
@@ -255,15 +269,15 @@
      0
     ],
     "family": "GCleaner",
-    "first_seen": "2026-12-14 16:30:35+00:00",
+    "first_seen": "2026-12-17 16:27:47+00:00",
     "key": "win.gcleaner",
     "last_seen": "2026-12-17 16:27:59+00:00",
-    "previous": 0
+    "previous": 1
    },
    {
     "aliases": [],
     "confidence": 95,
-    "count": 13,
+    "count": 11,
     "daily": [
      1,
      0,
@@ -274,28 +288,9 @@
      0
     ],
     "family": "Raven Stealer",
-    "first_seen": "2026-12-14 16:30:36+00:00",
+    "first_seen": "2026-12-15 15:35:02+00:00",
     "key": "win.ravenstealer",
     "last_seen": "2026-12-20 18:33:29+00:00",
-    "previous": 1
-   },
-   {
-    "aliases": [],
-    "confidence": 95,
-    "count": 10,
-    "daily": [
-     2,
-     0,
-     1,
-     0,
-     0,
-     5,
-     0
-    ],
-    "family": "Coinminer",
-    "first_seen": "2026-12-14 16:31:55+00:00",
-    "key": "win.coinminer",
-    "last_seen": "2026-12-20 18:33:34+00:00",
     "previous": 3
    },
    {
@@ -341,7 +336,26 @@
    {
     "aliases": [],
     "confidence": 95,
-    "count": 9,
+    "count": 8,
+    "daily": [
+     2,
+     0,
+     1,
+     0,
+     0,
+     5,
+     0
+    ],
+    "family": "Coinminer",
+    "first_seen": "2026-12-15 15:33:59+00:00",
+    "key": "win.coinminer",
+    "last_seen": "2026-12-20 18:33:34+00:00",
+    "previous": 5
+   },
+   {
+    "aliases": [],
+    "confidence": 95,
+    "count": 7,
     "daily": [
      0,
      0,
@@ -352,10 +366,10 @@
      0
     ],
     "family": "SalatStealer",
-    "first_seen": "2026-12-14 16:30:29+00:00",
+    "first_seen": "2026-12-17 16:27:41+00:00",
     "key": "win.salatstealer",
     "last_seen": "2026-12-20 18:33:31+00:00",
-    "previous": 12
+    "previous": 14
    },
    {
     "aliases": [
@@ -399,25 +413,6 @@
     "key": "win.valley_rat",
     "last_seen": "2026-12-20 18:32:47+00:00",
     "previous": 6
-   },
-   {
-    "aliases": [],
-    "confidence": 95,
-    "count": 6,
-    "daily": [
-     3,
-     0,
-     0,
-     0,
-     0,
-     1,
-     0
-    ],
-    "family": "Vidar",
-    "first_seen": "2026-12-14 16:31:52+00:00",
-    "key": "win.vidar",
-    "last_seen": "2026-12-20 18:33:36+00:00",
-    "previous": 7
    },
    {
     "aliases": [
@@ -561,21 +556,21 @@
    {
     "aliases": [],
     "confidence": 95,
-    "count": 3,
+    "count": 4,
     "daily": [
+     3,
      0,
      0,
      0,
      0,
-     0,
-     0,
+     1,
      0
     ],
-    "family": "ACR Stealer",
-    "first_seen": "2026-12-14 16:30:28+00:00",
-    "key": "win.acr_stealer",
-    "last_seen": "2026-12-14 16:31:54+00:00",
-    "previous": 0
+    "family": "Vidar",
+    "first_seen": "2026-12-15 15:34:19+00:00",
+    "key": "win.vidar",
+    "last_seen": "2026-12-20 18:33:36+00:00",
+    "previous": 9
    },
    {
     "aliases": [
@@ -700,27 +695,6 @@
     "previous": 0
    },
    {
-    "aliases": [
-     "Trupto"
-    ],
-    "confidence": 95,
-    "count": 2,
-    "daily": [
-     1,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "family": "CrossRAT",
-    "first_seen": "2026-12-14 16:31:51+00:00",
-    "key": "jar.crossrat",
-    "last_seen": "2026-12-15 15:34:02+00:00",
-    "previous": 1
-   },
-   {
     "aliases": [],
     "confidence": 95,
     "count": 2,
@@ -804,6 +778,27 @@
    },
    {
     "aliases": [
+     "Escobar"
+    ],
+    "confidence": 50,
+    "count": 1,
+    "daily": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "family": "Aberebot",
+    "first_seen": "2026-12-21 09:36:12+00:00",
+    "key": "apk.aberebot",
+    "last_seen": "2026-12-21 09:36:12+00:00",
+    "previous": 1
+   },
+   {
+    "aliases": [
      "AVE_MARIA",
      "AveMariaRAT",
      "Warzone RAT",
@@ -869,30 +864,6 @@
     "previous": 0
    },
    {
-    "aliases": [
-     "Agentemis",
-     "BEACON",
-     "CobaltStrike",
-     "cobeacon"
-    ],
-    "confidence": 95,
-    "count": 1,
-    "daily": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "family": "Cobalt Strike",
-    "first_seen": "2026-12-14 16:30:30+00:00",
-    "key": "win.cobalt_strike",
-    "last_seen": "2026-12-14 16:30:30+00:00",
-    "previous": 1
-   },
-   {
     "aliases": [],
     "confidence": 95,
     "count": 1,
@@ -912,11 +883,13 @@
     "previous": 1
    },
    {
-    "aliases": [],
+    "aliases": [
+     "Trupto"
+    ],
     "confidence": 95,
     "count": 1,
     "daily": [
-     0,
+     1,
      0,
      0,
      0,
@@ -924,11 +897,11 @@
      0,
      0
     ],
-    "family": "DarkCloud Stealer",
-    "first_seen": "2026-12-14 16:30:34+00:00",
-    "key": "win.darkcloud",
-    "last_seen": "2026-12-14 16:30:34+00:00",
-    "previous": 0
+    "family": "CrossRAT",
+    "first_seen": "2026-12-15 15:34:02+00:00",
+    "key": "jar.crossrat",
+    "last_seen": "2026-12-15 15:34:02+00:00",
+    "previous": 2
    },
    {
     "aliases": [],
@@ -1078,25 +1051,6 @@
     "daily": [
      0,
      0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "family": "Ligsterac",
-    "first_seen": "2026-12-14 16:30:32+00:00",
-    "key": "win.ligsterac",
-    "last_seen": "2026-12-14 16:30:32+00:00",
-    "previous": 0
-   },
-   {
-    "aliases": [],
-    "confidence": 95,
-    "count": 1,
-    "daily": [
-     0,
-     0,
      1,
      0,
      0,
@@ -1230,27 +1184,6 @@
    },
    {
     "aliases": [
-     "SilabRAT"
-    ],
-    "confidence": 95,
-    "count": 1,
-    "daily": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "family": "SnappyClient",
-    "first_seen": "2026-12-14 16:31:51+00:00",
-    "key": "win.snappy_client",
-    "last_seen": "2026-12-14 16:31:51+00:00",
-    "previous": 0
-   },
-   {
-    "aliases": [
      "SocksShell",
      "ZAPCAT"
     ],
@@ -1356,24 +1289,24 @@
     "previous": 0
    }
   ],
-  "families_in_export": 58,
-  "in_export": 317,
-  "last24h": 65,
-  "last7": 317,
-  "new_this_run": 65,
-  "newest_age_hours": 11.3,
+  "families_in_export": 53,
+  "in_export": 225,
+  "last24h": 1,
+  "last7": 225,
+  "new_this_run": 1,
+  "newest_age_hours": 11.5,
   "spark": "\u2583\u2582\u2586\u2587\u2581\u2581\u2588\u2586\u2581\u2588\u2581\u2581\u2586\u2581",
   "threat_types": [
    [
     "payload",
-    317
+    225
    ]
   ],
-  "window_hours": 146.1
+  "window_hours": 143.8
  },
  "infra": {
   "domains": {
-   "c2_7d": 1435,
+   "c2_7d": 1407,
    "daily": [
     [
      "2026-12-08",
@@ -1429,41 +1362,41 @@
     ],
     [
      "2026-12-21",
-     29
+     190
     ]
    ],
    "families": [
     [
      "IClickFix",
-     549
-    ],
-    [
-     "Unknown malware",
-     487
+     547
     ],
     [
      "AsyncRAT",
      478
     ],
     [
+     "Unknown malware",
+     467
+    ],
+    [
      "ClearFake",
-     397
+     395
     ],
     [
      "Vidar",
-     314
-    ],
-    [
-     "Unknown Stealer",
-     76
-    ],
-    [
-     "StrelaStealer",
-     74
+     291
     ],
     [
      "XMRIG",
-     74
+     80
+    ],
+    [
+     "Unknown Stealer",
+     77
+    ],
+    [
+     "StrelaStealer",
+     70
     ]
    ],
    "families_c2": [
@@ -1473,15 +1406,15 @@
     ],
     [
      "Vidar",
-     311
+     288
     ],
     [
      "Unknown malware",
-     289
+     271
     ],
     [
      "XMRIG",
-     74
+     80
     ],
     [
      "Agent Tesla",
@@ -1489,33 +1422,33 @@
     ],
     [
      "Mirai",
-     28
+     29
     ],
     [
      "RevStealer",
      27
     ],
     [
-     "WARDENStealer",
+     "Remus",
      26
     ]
    ],
-   "in_export": 2397,
-   "last24h": 221,
-   "last7": 2890,
-   "new_this_run": 75,
-   "newest_age_hours": 1.9,
-   "other_7d": 1455,
+   "in_export": 2367,
+   "last24h": 193,
+   "last7": 2859,
+   "new_this_run": 161,
+   "newest_age_hours": 1.1,
+   "other_7d": 1452,
    "ports": [],
-   "spark": "\u2582\u2582\u2582\u2582\u2582\u2582\u2582\u2584\u2583\u2588\u2583\u2583\u2583\u2581",
+   "spark": "\u2582\u2582\u2582\u2582\u2582\u2582\u2582\u2584\u2583\u2588\u2583\u2583\u2583\u2582",
    "types": [
     [
-     "botnet_cc",
-     1435
+     "payload_delivery",
+     1425
     ],
     [
-     "payload_delivery",
-     1428
+     "botnet_cc",
+     1407
     ],
     [
      "cc_skimming",
@@ -1524,7 +1457,7 @@
    ]
   },
   "ips": {
-   "c2_7d": 5057,
+   "c2_7d": 5081,
    "daily": [
     [
      "2026-12-08",
@@ -1556,7 +1489,7 @@
     ],
     [
      "2026-12-15",
-     722
+     723
     ],
     [
      "2026-12-16",
@@ -1580,13 +1513,13 @@
     ],
     [
      "2026-12-21",
-     57
+     473
     ]
    ],
    "families": [
     [
      "Unknown malware",
-     4285
+     4350
     ],
     [
      "Mirai",
@@ -1594,128 +1527,124 @@
     ],
     [
      "VShell",
-     90
+     87
     ],
     [
      "Sliver",
-     66
+     64
     ],
     [
      "AdaptixC2",
-     48
+     49
     ],
     [
      "Quasar RAT",
-     46
-    ],
-    [
-     "Remcos",
-     42
+     45
     ],
     [
      "Cobalt Strike",
-     41
+     42
+    ],
+    [
+     "Remcos",
+     38
     ]
    ],
    "families_c2": [
     [
      "Unknown malware",
-     4266
+     4332
     ],
     [
      "VShell",
-     90
+     87
     ],
     [
      "Sliver",
-     66
+     64
     ],
     [
      "Mirai",
-     61
+     60
     ],
     [
      "AdaptixC2",
-     48
+     49
     ],
     [
      "Quasar RAT",
-     46
-    ],
-    [
-     "Remcos",
-     42
+     45
     ],
     [
      "Cobalt Strike",
-     41
+     42
+    ],
+    [
+     "Remcos",
+     38
     ]
    ],
-   "in_export": 5545,
-   "last24h": 293,
-   "last7": 5160,
-   "new_this_run": 118,
-   "newest_age_hours": 0.3,
-   "other_7d": 103,
+   "in_export": 5558,
+   "last24h": 485,
+   "last7": 5183,
+   "new_this_run": 417,
+   "newest_age_hours": 0.7,
+   "other_7d": 102,
    "ports": [
     [
      443,
-     2090
+     2200
     ],
     [
      8787,
-     1038
+     998
     ],
     [
      80,
-     523
+     503
     ],
     [
      8443,
-     219
+     207
     ],
     [
      8080,
-     196
+     202
     ],
     [
      9999,
-     140
+     141
     ],
     [
      2096,
-     71
+     51
     ],
     [
      8084,
      48
     ]
    ],
-   "spark": "\u2588\u2586\u2585\u2586\u2583\u2584\u2584\u2584\u2584\u2586\u2585\u2583\u2583\u2581",
+   "spark": "\u2588\u2586\u2585\u2586\u2583\u2584\u2584\u2584\u2584\u2586\u2585\u2583\u2583\u2583",
    "types": [
     [
      "botnet_cc",
-     5057
+     5081
     ],
     [
      "payload_delivery",
-     103
+     102
     ]
    ]
   },
-  "overlap_total": 275
+  "overlap_total": 260
  },
- "status": "pass",
+ "status": "warn",
  "urls": {
-  "added_24h": 10612,
-  "added_7d": 52595,
-  "bare_ip_online": 5551,
-  "bare_ip_share": 15,
+  "added_24h": 6433,
+  "added_7d": 53189,
+  "bare_ip_online": 5229,
+  "bare_ip_share": 14,
   "daily": [
-   [
-    "2026-12-07",
-    26013
-   ],
    [
     "2026-12-08",
     20139
@@ -1766,151 +1695,155 @@
    ],
    [
     "2026-12-20",
-    8324
+    10057
+   ],
+   [
+    "2026-12-21",
+    5981
    ]
   ],
   "extensions": [
    [
     "(none)",
-    78768
+    81260
    ],
    [
     "js",
-    22501
+    24320
    ],
    [
     "ttf",
-    19751
+    19938
    ],
    [
     "woff2",
-    11580
+    11243
    ],
    [
     "mjs",
-    9579
+    9953
    ],
    [
     "py",
-    7293
+    7547
    ],
    [
     "zip",
-    5552
+    6963
    ],
    [
     "sh",
-    5250
+    5352
    ]
   ],
-  "new_since_last": 11152,
-  "newest_age_hours": 0.3,
-  "offline": 24453,
-  "online": 152335,
+  "new_since_last": 7715,
+  "newest_age_hours": 0.1,
+  "offline": 25611,
+  "online": 157806,
   "online_share": 86,
   "platform_share": 84,
-  "platform_urls": 147742,
+  "platform_urls": 153627,
   "platforms": [
    [
     "GitHub",
-    147088
+    152981
    ],
    [
     "Dropbox",
-    136
+    138
    ],
    [
     "GitLab",
-    107
+    118
    ],
    [
     "AWS",
-    72
+    93
    ],
    [
     "Discord",
-    71
-   ],
-   [
-    "Google Drive",
-    65
+    62
    ],
    [
     "Cloudflare R2",
-    53
+    51
    ],
    [
     "Cloudflare Pages",
-    45
+    46
+   ],
+   [
+    "Google Drive",
+    38
    ]
   ],
   "platforms_online": [
    [
     "GitHub",
-    146381
+    152271
    ],
    [
     "GitLab",
-    26
+    33
    ],
    [
     "Cloudflare Pages",
-    9
-   ],
-   [
-    "GitHub Pages",
-    5
+    10
    ],
    [
     "Cloudflare R2",
     3
    ],
    [
-    "Discord",
-    2
-   ],
-   [
     "jsDelivr",
     2
    ],
    [
-    "Cloudflare Workers",
+    "Discord",
+    1
+   ],
+   [
+    "CloudFront",
+    1
+   ],
+   [
+    "Dropbox",
     1
    ]
   ],
   "risers": [
    [
     "PolinRider",
-    11183,
+    16026,
     0
    ],
    [
     "SmartLoader",
-    2565,
-    169
-   ],
-   [
-    "py",
-    4757,
-    2515
+    3996,
+    165
    ],
    [
     "lua",
-    1209,
+    2424,
     0
    ],
    [
-    "DEVBOX",
-    1499,
-    686
+    "elf",
+    1753,
+    1012
    ],
    [
-    "elf",
-    1496,
-    1128
+    "arm",
+    645,
+    107
+   ],
+   [
+    "honeypot",
+    611,
+    77
    ]
   ],
-  "spark": "\u2588\u2586\u2584\u2582\u2581\u2581\u2584\u2582\u2583\u2583\u2583\u2584\u2583\u2583",
+  "spark": "\u2588\u2585\u2583\u2581\u2581\u2585\u2583\u2583\u2583\u2583\u2585\u2584\u2584\u2583",
   "tag_combos": [
    [
     "DEVPOPPER,github,js,TxDataHiding",
@@ -1922,7 +1855,7 @@
    ],
    [
     "DEVPOPPER,github,js,PolinRider,TxDataHiding",
-    6953
+    9828
    ],
    [
     "DEVPOPPER,github,py,TxDataHiding",
@@ -1930,11 +1863,11 @@
    ],
    [
     "Mozi",
-    5625
+    5750
    ],
    [
     "DEVPOPPER,github,js,PolinRider,VSCode",
-    3658
+    5373
    ],
    [
     "github,js,VSCode",
@@ -1948,101 +1881,101 @@
   "tags": [
    [
     "github",
-    142349
+    147025
    ],
    [
     "DEVPOPPER",
-    132523
+    137348
    ],
    [
     "js",
-    131298
+    135613
    ],
    [
     "TxDataHiding",
-    100121
+    102962
    ],
    [
     "VSCode",
-    37644
+    38947
    ],
    [
     "PolinRider",
-    11183
+    16026
    ],
    [
     "Mozi",
-    10694
+    10770
    ],
    [
     "py",
-    7272
+    7525
    ],
    [
     "mirai",
-    6495
+    6601
    ],
    [
     "elf",
-    5728
+    6028
    ]
   ],
   "tags_online": [
    [
     "github",
-    141656
+    146324
    ],
    [
     "DEVPOPPER",
-    132026
+    136847
    ],
    [
     "js",
-    130719
+    135025
    ],
    [
     "TxDataHiding",
-    99766
+    102606
    ],
    [
     "VSCode",
-    37486
+    38787
    ],
    [
     "PolinRider",
-    11181
+    16021
    ],
    [
     "py",
-    7264
+    7517
    ],
    [
     "SmartLoader",
-    3926
+    5365
    ],
    [
     "SalatStealer",
-    2787
+    2727
    ],
    [
-    "DEVBOX",
-    2447
+    "lua",
+    2424
    ]
   ],
   "threats": [
    [
     "malware_download",
-    176788
+    183417
    ]
   ],
-  "total": 176788,
-  "unique_domains": 1100,
-  "unique_hosts": 7905,
-  "unique_ips": 6805,
-  "unique_online_hosts": 1380,
-  "untagged": 7044,
-  "window_days": 30.7
+  "total": 183417,
+  "unique_domains": 1098,
+  "unique_hosts": 8051,
+  "unique_ips": 6953,
+  "unique_online_hosts": 1308,
+  "untagged": 7145,
+  "window_days": 30.9
  },
- "urls_at": "2026-12-20T17:24:26.261748+00:00",
+ "urls_at": "2026-12-21T21:09:02.479766+00:00",
  "version": "2.0.0"
 }
