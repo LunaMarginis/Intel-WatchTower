@@ -4,19 +4,19 @@ Daily malware intelligence from abuse.ch: what is new, who is behind it, and whe
 
 ![collect](https://github.com/LunaMarginis/Intel-WatchTower/actions/workflows/collect.yml/badge.svg)
 
-**Last run:** 2026-12-22 19:25 UTC · **Health:** ⚠️ 27 checks passed, **2 warning(s)**: see Data health.
+**Last run:** 2026-12-23 06:12 UTC · **Health:** ⚠️ 21 checks passed, **1 warning(s)**: see Data health.
 
 ## At a glance
 
 |  | 🧬 ThreatFox · MD5 hashes | 🔗 URLhaus · malware URLs |
 |---|---|---|
-| In the latest export | 156 | 192,618 |
-| New since the previous run | 0 | 10,644 |
-| Added in the last 24 hours | 0 | 11,193 |
-| Added in the last 7 days | 156 | 58,977 |
+| In the latest export | 242 | 192,618 |
+| New since the previous run | 86 | 10,644 |
+| Added in the last 24 hours | 86 | 11,193 |
+| Added in the last 7 days | 242 | 58,977 |
 | Online right now | – | 166,773 (87%) |
-| Period the export covers | 89.1 h | 30.8 days |
-| Newest entry | 33.8 h ago | 0 min ago |
+| Period the export covers | 123.1 h | 30.8 days |
+| Newest entry | 10.7 h ago | 0 min ago |
 
 _URL data refreshed 2026-12-22 19:25 UTC._
 
@@ -28,23 +28,23 @@ Unique MD5 hashes first reported in the last 7 days, against the 7 days before.
 
 | # | Family | Hashes (7 d) | vs previous 7 d | Per day | First seen (UTC) | Confidence | Also known as |
 |---|---|---|---|---|---|---|---|
-| 1 | **DarkComet** | 51 | 🆕 new | `▁█▁▁▁▁▁` | 12-17 16:28 | 95% | Breut, Fynloski, klovbot |
-| 2 | **GCleaner** | 13 | ▲ +12 | `▁█▁▁▁▁▁` | 12-17 16:27 | 95% | – |
-| 3 | **AsyncRAT** | 11 | ▬ 0 | `▁█▂▁▂▁▁` | 12-17 16:27 | 93% | – |
-| 4 | **Raven Stealer** | 10 | ▲ +6 | `▁▁▁▁█▁▁` | 12-20 18:32 | 95% | – |
-| 5 | **Exile RAT** | 9 | ▲ +8 | `▁▂▁▁█▁▁` | 12-17 16:27 | 95% | – |
-| 6 | **SalatStealer** | 7 | ▼ -7 | `▁▂▁▁█▁▁` | 12-17 16:27 | 95% | – |
-| 7 | **Coinminer** | 6 | ▼ -1 | `▁▂▁▁█▁▁` | 12-17 16:27 | 95% | – |
-| 8 | **NjRAT** | 6 | ▼ -10 | `▁▁▁▁█▁▁` | 12-20 18:32 | 95% | Bladabindi, Lime-Worm |
-| 9 | **ValleyRAT** | 5 | ▼ -2 | `▁▁▁▁█▁▁` | 12-20 18:32 | 95% | Winos |
-| 10 | **stealler** | 4 | ▲ +1 | `▁█▁▁█▁▁` | 12-17 16:27 | 95% | – |
-**New hashes per day, last 14 days:** `▂▆▇▁▁█▆▁█▁▁▆▁▁` (today 0, busiest day 93).
+| 1 | **ZStealer** | 70 | ▼ -63 | `▁▁▁▁▁█▁` | 12-22 19:30 | 95% | ZStealer |
+| 2 | **DarkComet** | 51 | 🆕 new | `█▁▁▁▁▁▁` | 12-17 16:28 | 95% | Breut, Fynloski, klovbot |
+| 3 | **Raven Stealer** | 14 | ▲ +10 | `▁▁▁█▁▄▁` | 12-20 18:32 | 95% | – |
+| 4 | **GCleaner** | 13 | ▲ +12 | `█▁▁▁▁▁▁` | 12-17 16:27 | 95% | – |
+| 5 | **AsyncRAT** | 12 | ▲ +1 | `█▂▁▂▁▂▁` | 12-17 16:27 | 93% | – |
+| 6 | **Exile RAT** | 9 | ▲ +8 | `▂▁▁█▁▁▁` | 12-17 16:27 | 95% | – |
+| 7 | **Coinminer** | 8 | ▲ +1 | `▂▁▁█▁▄▁` | 12-17 16:27 | 95% | – |
+| 8 | **SalatStealer** | 7 | ▼ -7 | `▂▁▁█▁▁▁` | 12-17 16:27 | 95% | – |
+| 9 | **NjRAT** | 6 | ▼ -10 | `▁▁▁█▁▁▁` | 12-20 18:32 | 95% | Bladabindi, Lime-Worm |
+| 10 | **stealler** | 6 | ▲ +3 | `█▁▁█▁█▁` | 12-17 16:27 | 95% | – |
+**New hashes per day, last 14 days:** `▆▇▁▁█▆▁█▁▁▆▁▇▁` (today 0, busiest day 93).
 
-**Threat types:** payload 156  
-**Reporter confidence in the latest export:** 50–95% (average 94%)  
+**Threat types:** payload 242  
+**Reporter confidence in the latest export:** 50–95% (average 95%)  
 **Tags (7 d):** metastelar 1, anyrun 1, redline 1, stealer 1, asyncrat 1, rat 1, gambling 1, malware 1  
 
-_Archive: 4,153 hashes collected so far (kept up to 400 days)._
+_Archive: 4,239 hashes collected so far (kept up to 400 days)._
 
 ## 🔗 Malware URLs
 
@@ -81,56 +81,49 @@ Domains and IP addresses reported to ThreatFox, with the malware family behind t
 
 |  | 🌐 Domains | 🖥️ IP addresses |
 |---|---|---|
-| In the latest export | 2,315 | 5,748 |
-| New since the previous run | 75 | 337 |
-| First reported, last 24 h | 352 | 782 |
-| First reported, last 7 days | 2,802 | 5,282 |
-| …of them command-and-control | 1,183 | 5,181 |
-| …delivery and other | 1,619 | 101 |
+| In the latest export | 2,307 | 5,793 |
+| New since the previous run | 57 | 327 |
+| First reported, last 24 h | 123 | 662 |
+| First reported, last 7 days | 2,794 | 5,281 |
+| …of them command-and-control | 1,194 | 5,183 |
+| …delivery and other | 1,600 | 98 |
 
 
-**Domains, top families (7 days):** IClickFix 758, AsyncRAT 475, ClearFake 373, Vidar 288, Unknown malware 275  
-**Domains, top command-and-control families:** AsyncRAT 475, Vidar 285, Unknown malware 89, XMRIG 80, Agent Tesla 31  
+**Domains, top families (7 days):** IClickFix 758, AsyncRAT 475, ClearFake 364, Vidar 288, Unknown malware 279  
+**Domains, top command-and-control families:** AsyncRAT 475, Vidar 285, Unknown malware 90, XMRIG 80, WARDENStealer 31  
 
-**IP addresses, top families (7 days):** Unknown malware 4,523, Mirai 93, VShell 83, Sliver 69, AdaptixC2 50  
-**IP addresses, top command-and-control families:** Unknown malware 4,505, VShell 83, Sliver 69, AdaptixC2 50, Quasar RAT 46  
-**Most reported ports:** 443 (2,473), 8787 (984), 80 (528), 8080 (181), 9999 (139), 8443 (103), 8084 (50), 31337 (47)  
+**IP addresses, top families (7 days):** Unknown malware 4,545, Mirai 88, VShell 86, Sliver 67, Quasar RAT 49  
+**IP addresses, top command-and-control families:** Unknown malware 4,527, VShell 86, Sliver 67, Quasar RAT 49, AdaptixC2 48  
+**Most reported ports:** 443 (2,520), 8787 (974), 80 (517), 8080 (201), 9999 (139), 8443 (85), 8084 (51), 31337 (49)  
 
-**Also serving malware in URLhaus:** 254 entries (the list itself is not published).
+**Also serving malware in URLhaus:** 243 entries (the list itself is not published).
 
 ## Data health
 
 |  | Check | Result |
 |---|---|---|
-| ✅ | `threatfox: download` | 6873 KB in 14.3 s |
+| ✅ | `threatfox: download` | 6871 KB in 23.3 s |
 | ✅ | `threatfox: columns` | all 10 needed columns present (5 others ignored) |
-| ✅ | `threatfox: lines read` | all 156 data lines parsed |
+| ✅ | `threatfox: lines read` | all 242 data lines parsed |
 | ✅ | `threatfox: values valid` | every row passed validation |
-| ✅ | `threatfox: volume` | 156 rows (last time 225) |
-| ⚠️ | `threatfox: freshness` | newest hash is 33.8 h old |
-| ✅ | `threatfox: freshness` | export file is 0.7 h old |
-| ⚠️ | `threatfox: new items` | 0 new far below the recent average of 13 |
-| ✅ | `urlhaus: download` | 48504 KB in 125.6 s |
-| ✅ | `urlhaus: columns` | all 7 needed columns present (2 others ignored) |
-| ✅ | `urlhaus: lines read` | all 192618 data lines parsed |
-| ✅ | `urlhaus: values valid` | every row passed validation |
-| ✅ | `urlhaus: volume` | 192618 rows (last time 183417) |
-| ✅ | `urlhaus: freshness` | export file is 0.2 h old |
-| ✅ | `urlhaus: freshness` | newest URL is 0.2 h old |
-| ✅ | `urlhaus: indicators` | 10644 new URLs and 813 status changes recorded |
+| ✅ | `threatfox: volume` | 242 rows (last time 156) |
+| ✅ | `threatfox: freshness` | newest hash is 10.7 h old |
+| ✅ | `threatfox: freshness` | export file is 0.5 h old |
+| ⚠️ | `threatfox: new items` | 86 new far above the recent average of 13 |
+| ✅ | `urlhaus: refresh` | not due: refreshed 2026-12-22 19:25 UTC (once a day) |
 | ✅ | `threatfox domains: columns` | all 10 needed columns present (5 others ignored) |
-| ✅ | `threatfox domains: lines read` | all 2315 data lines parsed |
+| ✅ | `threatfox domains: lines read` | all 2307 data lines parsed |
 | ✅ | `threatfox domains: values valid` | every row passed validation |
-| ✅ | `threatfox domains: volume` | 2315 rows (last time 2538) |
-| ✅ | `threatfox domains: freshness` | newest entry is 0.8 h old |
-| ✅ | `threatfox domains: freshness` | export file is 0.7 h old |
+| ✅ | `threatfox domains: volume` | 2307 rows (last time 2315) |
+| ✅ | `threatfox domains: freshness` | newest entry is 0.5 h old |
+| ✅ | `threatfox domains: freshness` | export file is 0.5 h old |
 | ✅ | `threatfox ips: columns` | all 10 needed columns present (5 others ignored) |
-| ✅ | `threatfox ips: lines read` | all 6927 data lines parsed |
+| ✅ | `threatfox ips: lines read` | all 6907 data lines parsed |
 | ✅ | `threatfox ips: values valid` | every row passed validation |
-| ✅ | `threatfox ips: volume` | 5748 rows (last time 5747) |
-| ✅ | `threatfox ips: freshness` | newest entry is 1.0 h old |
-| ✅ | `threatfox ips: freshness` | export file is 0.7 h old |
-| ✅ | `output safety` | 14 published files contain no live URL |
+| ✅ | `threatfox ips: volume` | 5793 rows (last time 5748) |
+| ✅ | `threatfox ips: freshness` | newest entry is 0.5 h old |
+| ✅ | `threatfox ips: freshness` | export file is 0.5 h old |
+| ✅ | `output safety` | 12 published files contain no live URL |
 
 ## How this works
 
