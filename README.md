@@ -4,19 +4,19 @@ Daily malware intelligence from abuse.ch: what is new, who is behind it, and whe
 
 ![collect](https://github.com/LunaMarginis/Intel-WatchTower/actions/workflows/collect.yml/badge.svg)
 
-**Last run:** 2026-12-27 05:57 UTC · **Health:** ❌ **1 check(s) failed**: the affected data was kept from the previous good run.
+**Last run:** 2026-12-27 18:07 UTC · **Health:** ❌ **1 check(s) failed**, 1 warning(s): the affected data was kept from the previous good run.
 
 ## At a glance
 
 |  | 🧬 ThreatFox · MD5 hashes | 🔗 URLhaus · malware URLs |
 |---|---|---|
 | In the latest export | 309 | 55,379 |
-| New since the previous run | 58 | 34,389 |
+| New since the previous run | 0 | 34,389 |
 | Added in the last 24 hours | 58 | 24,530 |
 | Added in the last 7 days | 309 | 55,379 |
 | Online right now | – | 53,585 (97%) |
 | Period the export covers | 144.0 h | 2.1 days |
-| Newest entry | 11.4 h ago | 1.2 h ago |
+| Newest entry | 23.6 h ago | 1.2 h ago |
 
 _URL data refreshed 2026-12-26 06:09 UTC._
 
@@ -81,49 +81,49 @@ Domains and IP addresses reported to ThreatFox, with the malware family behind t
 
 |  | 🌐 Domains | 🖥️ IP addresses |
 |---|---|---|
-| In the latest export | 3,110 | 5,180 |
-| New since the previous run | 43 | 228 |
-| First reported, last 24 h | 1,806 | 684 |
-| First reported, last 7 days | 3,114 | 4,804 |
-| …of them command-and-control | 1,157 | 4,734 |
-| …delivery and other | 1,957 | 70 |
+| In the latest export | 3,116 | 5,428 |
+| New since the previous run | 152 | 420 |
+| First reported, last 24 h | 185 | 645 |
+| First reported, last 7 days | 3,116 | 5,045 |
+| …of them command-and-control | 1,138 | 4,970 |
+| …delivery and other | 1,978 | 75 |
 
 
-**Domains, top families (7 days):** Unknown malware 1,825, ClearFake 306, Vidar 274, IClickFix 233, Unknown Stealer 69  
-**Domains, top command-and-control families:** Unknown malware 643, Vidar 272, Phorpiex 36, XMRIG 29, Mirai 25  
+**Domains, top families (7 days):** Unknown malware 1,869, ClearFake 307, Vidar 273, IClickFix 265, magecart 60  
+**Domains, top command-and-control families:** Unknown malware 651, Vidar 271, Phorpiex 36, RevStealer 22, Unknown RAT 16  
 
-**IP addresses, top families (7 days):** Unknown malware 4,259, Mirai 83, VShell 65, PureRAT 44, ValleyRAT 40  
-**IP addresses, top command-and-control families:** Unknown malware 4,250, VShell 65, PureRAT 44, ValleyRAT 40, AdaptixC2 34  
-**Most reported ports:** 443 (2,238), 8787 (1,008), 80 (411), 8080 (357), 8443 (67), 3000 (65), 8000 (33), 5252 (28)  
+**IP addresses, top families (7 days):** Unknown malware 4,506, Mirai 84, VShell 69, PureRAT 42, ValleyRAT 40  
+**IP addresses, top command-and-control families:** Unknown malware 4,491, VShell 69, PureRAT 42, ValleyRAT 40, Cobalt Strike 32  
+**Most reported ports:** 443 (2,322), 8787 (1,070), 80 (545), 8080 (372), 8443 (66), 3000 (64), 8000 (32), 5252 (28)  
 
-**Also serving malware in URLhaus:** 49 entries (the list itself is not published).
+**Also serving malware in URLhaus:** 47 entries (the list itself is not published).
 
 ## Data health
 
 |  | Check | Result |
 |---|---|---|
-| ✅ | `threatfox: download` | 6988 KB in 23.6 s |
+| ✅ | `threatfox: download` | 7028 KB in 32.6 s |
 | ✅ | `threatfox: columns` | all 10 needed columns present (5 others ignored) |
 | ✅ | `threatfox: lines read` | all 309 data lines parsed |
 | ✅ | `threatfox: values valid` | every row passed validation |
-| ✅ | `threatfox: volume` | 309 rows (last time 251) |
-| ✅ | `threatfox: freshness` | newest hash is 11.4 h old |
-| ✅ | `threatfox: freshness` | export file is 0.3 h old |
-| ✅ | `threatfox: new items` | 58 new (recent average 21) |
+| ✅ | `threatfox: volume` | 309 rows (last time 309) |
+| ✅ | `threatfox: freshness` | newest hash is 23.6 h old |
+| ✅ | `threatfox: freshness` | export file is 0.5 h old |
+| ⚠️ | `threatfox: new items` | 0 new far below the recent average of 20 |
 | ❌ | `urlhaus: download` | https://urlhaus-api.abuse.ch/v2/files/exports/AUTH-KEY/recent.csv is larger than the 60 MB limit |
 | ✅ | `threatfox domains: columns` | all 10 needed columns present (5 others ignored) |
-| ✅ | `threatfox domains: lines read` | all 3117 data lines parsed |
+| ✅ | `threatfox domains: lines read` | all 3134 data lines parsed |
 | ✅ | `threatfox domains: values valid` | every row passed validation |
-| ✅ | `threatfox domains: volume` | 3110 rows (last time 3157) |
-| ✅ | `threatfox domains: freshness` | newest entry is 0.5 h old |
-| ✅ | `threatfox domains: freshness` | export file is 0.3 h old |
+| ✅ | `threatfox domains: volume` | 3116 rows (last time 3110) |
+| ✅ | `threatfox domains: freshness` | newest entry is 0.8 h old |
+| ✅ | `threatfox domains: freshness` | export file is 0.5 h old |
 | ✅ | `threatfox ips: columns` | all 10 needed columns present (5 others ignored) |
-| ✅ | `threatfox ips: lines read` | all 6218 data lines parsed |
+| ✅ | `threatfox ips: lines read` | all 6742 data lines parsed |
 | ✅ | `threatfox ips: values valid` | every row passed validation |
-| ✅ | `threatfox ips: volume` | 5180 rows (last time 5250) |
-| ✅ | `threatfox ips: freshness` | newest entry is 0.3 h old |
-| ✅ | `threatfox ips: freshness` | export file is 0.3 h old |
-| ✅ | `output safety` | 12 published files contain no live URL |
+| ✅ | `threatfox ips: volume` | 5428 rows (last time 5180) |
+| ✅ | `threatfox ips: freshness` | newest entry is 0.6 h old |
+| ✅ | `threatfox ips: freshness` | export file is 0.5 h old |
+| ✅ | `output safety` | 11 published files contain no live URL |
 
 ## How this works
 

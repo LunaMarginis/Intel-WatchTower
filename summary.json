@@ -1,8 +1,8 @@
 {
- "at": "2026-12-27T05:57:41+00:00",
+ "at": "2026-12-27T18:07:11+00:00",
  "checks": [
   {
-   "detail": "6988 KB in 23.6 s",
+   "detail": "7028 KB in 32.6 s",
    "name": "threatfox: download",
    "status": "pass"
   },
@@ -22,24 +22,24 @@
    "status": "pass"
   },
   {
-   "detail": "309 rows (last time 251)",
+   "detail": "309 rows (last time 309)",
    "name": "threatfox: volume",
    "status": "pass"
   },
   {
-   "detail": "newest hash is 11.4 h old",
+   "detail": "newest hash is 23.6 h old",
    "name": "threatfox: freshness",
    "status": "pass"
   },
   {
-   "detail": "export file is 0.3 h old",
+   "detail": "export file is 0.5 h old",
    "name": "threatfox: freshness",
    "status": "pass"
   },
   {
-   "detail": "58 new (recent average 21)",
+   "detail": "0 new, far below the recent average of 20",
    "name": "threatfox: new items",
-   "status": "pass"
+   "status": "warn"
   },
   {
    "detail": "https://urlhaus-api.abuse.ch/v2/files/exports/<AUTH-KEY>/recent.csv is larger than the 60 MB limit",
@@ -52,7 +52,7 @@
    "status": "pass"
   },
   {
-   "detail": "all 3,117 data lines parsed",
+   "detail": "all 3,134 data lines parsed",
    "name": "threatfox domains: lines read",
    "status": "pass"
   },
@@ -62,17 +62,17 @@
    "status": "pass"
   },
   {
-   "detail": "3,110 rows (last time 3,157)",
+   "detail": "3,116 rows (last time 3,110)",
    "name": "threatfox domains: volume",
    "status": "pass"
   },
   {
-   "detail": "newest entry is 0.5 h old",
+   "detail": "newest entry is 0.8 h old",
    "name": "threatfox domains: freshness",
    "status": "pass"
   },
   {
-   "detail": "export file is 0.3 h old",
+   "detail": "export file is 0.5 h old",
    "name": "threatfox domains: freshness",
    "status": "pass"
   },
@@ -82,7 +82,7 @@
    "status": "pass"
   },
   {
-   "detail": "all 6,218 data lines parsed",
+   "detail": "all 6,742 data lines parsed",
    "name": "threatfox ips: lines read",
    "status": "pass"
   },
@@ -92,22 +92,22 @@
    "status": "pass"
   },
   {
-   "detail": "5,180 rows (last time 5,250)",
+   "detail": "5,428 rows (last time 5,180)",
    "name": "threatfox ips: volume",
    "status": "pass"
   },
   {
-   "detail": "newest entry is 0.3 h old",
+   "detail": "newest entry is 0.6 h old",
    "name": "threatfox ips: freshness",
    "status": "pass"
   },
   {
-   "detail": "export file is 0.3 h old",
+   "detail": "export file is 0.5 h old",
    "name": "threatfox ips: freshness",
    "status": "pass"
   },
   {
-   "detail": "12 published files contain no live URL",
+   "detail": "11 published files contain no live URL",
    "name": "output safety",
    "status": "pass"
   }
@@ -1407,8 +1407,8 @@
   "in_export": 309,
   "last24h": 58,
   "last7": 309,
-  "new_this_run": 58,
-  "newest_age_hours": 11.4,
+  "new_this_run": 0,
+  "newest_age_hours": 23.6,
   "spark": "\u2588\u2586\u2581\u2588\u2581\u2581\u2586\u2581\u2587\u2585\u2584\u2581\u2585\u2581",
   "threat_types": [
    [
@@ -1420,7 +1420,7 @@
  },
  "infra": {
   "domains": {
-   "c2_7d": 1157,
+   "c2_7d": 1138,
    "daily": [
     [
      "2026-12-14",
@@ -1476,93 +1476,93 @@
     ],
     [
      "2026-12-27",
-     19
+     171
     ]
    ],
    "families": [
     [
      "Unknown malware",
-     1825
+     1869
     ],
     [
      "ClearFake",
-     306
+     307
     ],
     [
      "Vidar",
-     274
+     273
     ],
     [
      "IClickFix",
-     233
-    ],
-    [
-     "Unknown Stealer",
-     69
+     265
     ],
     [
      "magecart",
      60
     ],
     [
-     "Unknown Loader",
-     40
-    ],
-    [
      "Phorpiex",
      36
+    ],
+    [
+     "Unknown Loader",
+     35
+    ],
+    [
+     "Unknown Stealer",
+     31
     ]
    ],
    "families_c2": [
     [
      "Unknown malware",
-     643
+     651
     ],
     [
      "Vidar",
-     272
+     271
     ],
     [
      "Phorpiex",
      36
     ],
     [
-     "XMRIG",
-     29
-    ],
-    [
-     "Mirai",
-     25
-    ],
-    [
      "RevStealer",
-     23
+     22
+    ],
+    [
+     "Unknown RAT",
+     16
     ],
     [
      "XWorm",
      16
     ],
     [
+     "Mirai",
+     15
+    ],
+    [
      "WARDENStealer",
      15
     ]
    ],
-   "in_export": 3110,
-   "last24h": 1806,
-   "last7": 3114,
-   "new_this_run": 43,
-   "newest_age_hours": 0.5,
-   "other_7d": 1957,
+   "in_export": 3116,
+   "last24h": 185,
+   "last7": 3116,
+   "new_this_run": 152,
+   "newest_age_hours": 0.8,
+   "other_7d": 1978,
    "ports": [],
-   "spark": "\u2582\u2583\u2582\u2585\u2582\u2582\u2582\u2583\u2582\u2582\u2582\u2582\u2588\u2581",
+   "spark": "\u2582\u2583\u2582\u2585\u2582\u2582\u2582\u2583\u2582\u2582\u2582\u2582\u2588\u2582",
    "types": [
     [
      "payload_delivery",
-     1896
+     1917
     ],
     [
      "botnet_cc",
-     1157
+     1138
     ],
     [
      "cc_skimming",
@@ -1571,7 +1571,7 @@
    ]
   },
   "ips": {
-   "c2_7d": 4734,
+   "c2_7d": 4970,
    "daily": [
     [
      "2026-12-14",
@@ -1627,130 +1627,130 @@
     ],
     [
      "2026-12-27",
-     144
+     564
     ]
    ],
    "families": [
     [
      "Unknown malware",
-     4259
+     4506
     ],
     [
      "Mirai",
-     83
+     84
     ],
     [
      "VShell",
-     65
+     69
     ],
     [
      "PureRAT",
-     44
+     42
     ],
     [
      "ValleyRAT",
      40
     ],
     [
-     "AdaptixC2",
-     34
-    ],
-    [
      "Cobalt Strike",
      32
     ],
     [
-     "Remcos",
+     "AdaptixC2",
+     30
+    ],
+    [
+     "Sliver",
      28
     ]
    ],
    "families_c2": [
     [
      "Unknown malware",
-     4250
+     4491
     ],
     [
      "VShell",
-     65
+     69
     ],
     [
      "PureRAT",
-     44
+     42
     ],
     [
      "ValleyRAT",
      40
     ],
     [
-     "AdaptixC2",
-     34
-    ],
-    [
      "Cobalt Strike",
      32
     ],
     [
-     "Mirai",
-     29
+     "AdaptixC2",
+     30
     ],
     [
-     "Remcos",
+     "Mirai",
+     30
+    ],
+    [
+     "Sliver",
      28
     ]
    ],
-   "in_export": 5180,
-   "last24h": 684,
-   "last7": 4804,
-   "new_this_run": 228,
-   "newest_age_hours": 0.3,
-   "other_7d": 70,
+   "in_export": 5428,
+   "last24h": 645,
+   "last7": 5045,
+   "new_this_run": 420,
+   "newest_age_hours": 0.6,
+   "other_7d": 75,
    "ports": [
     [
      443,
-     2238
+     2322
     ],
     [
      8787,
-     1008
+     1070
     ],
     [
      80,
-     411
+     545
     ],
     [
      8080,
-     357
+     372
     ],
     [
      8443,
-     67
+     66
     ],
     [
      3000,
-     65
+     64
     ],
     [
      8000,
-     33
+     32
     ],
     [
      5252,
      28
     ]
    ],
-   "spark": "\u2585\u2585\u2586\u2588\u2587\u2584\u2584\u2585\u2585\u2585\u2585\u2586\u2586\u2582",
+   "spark": "\u2585\u2585\u2586\u2588\u2587\u2584\u2584\u2585\u2585\u2585\u2585\u2586\u2586\u2584",
    "types": [
     [
      "botnet_cc",
-     4734
+     4970
     ],
     [
      "payload_delivery",
-     70
+     75
     ]
    ]
   },
-  "overlap_total": 49
+  "overlap_total": 47
  },
  "status": "fail",
  "urls": {
